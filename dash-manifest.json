@@ -1,0 +1,18 @@
+{
+  "id": "/fieldreport/dashboard.html",
+  "name": "DGM Dashboard",
+  "short_name": "Dashboard",
+  "description": "Dashboard của đội Sales DGM.",
+  "lang": "vi",
+  "start_url": "dashboard.html",
+  "scope": "dashboard.html",
+  "display": "standalone",
+  "background_color": "#0b0b0c",
+  "theme_color": "#0b0b0c",
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "dash-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "dash-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "dash-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
